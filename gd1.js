@@ -10,6 +10,7 @@ function kirimDataServer(npm, kelas, isSuccess) {
   });
 }
 
+
 async function prosesSinkronisasi(npm, kelas, isSuccess) {
   try {
     const hasil = await kirimDataServer(npm, kelas, isSuccess);
